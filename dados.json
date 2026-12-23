@@ -1,6 +1,14 @@
 {
   "dias": [
     {
+      "data": "2026-12-22",
+      "lotofacil": [
+        "img/2026-12-22-lf_01.png"
+      ],
+      "lotomania": [],
+      "megasena": []
+    },
+    {
       "data": "2026-12-21",
       "lotofacil": [
         "img/2026-12-21-lf_01.png"
@@ -12,14 +20,6 @@
         "img/2026-12-21-lm_04.png",
         "img/2026-12-21-lm_05.png"
       ],
-      "megasena": []
-    },
-    {
-      "data": "2026-12-19",
-      "lotofacil": [
-        "img/2026-12-19-lf_01.png"
-      ],
-      "lotomania": [],
       "megasena": []
     }
   ]
